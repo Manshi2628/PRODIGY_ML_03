@@ -24,6 +24,9 @@ The project helps understand image classification techniques and demonstrates ho
 ## 📂 Dataset
 
 The dataset consists of cat and dog images, divided into folders.
+kaggle dataset name: Cats Vs Dogs (1000)
+I use only train dataset to classify images
+
 
 **Features used:**
 
