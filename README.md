@@ -1,55 +1,75 @@
+
 # PRODIGY_ML_03
-Implement a support vector machine (SVM) to classify images of cats and dogs from the Kaggle dataset.
 
-Project Overview
+🐱🐶 **Cat vs Dog Image Classification using SVM & HOG Features**
 
-This project classifies images of cats and dogs using Support Vector Machines (SVM) with Histogram of Oriented Gradients (HOG) features.
-It can predict single images or multiple images at once and provides model performance metrics.
+---
 
-Features
+## 🧠 Task-03: Image Classification of Cats and Dogs
 
-Extracts HOG features from images for better representation.
+This repository contains the implementation of a **Support Vector Machine (SVM)** model with **Histogram of Oriented Gradients (HOG) features** to classify images as cats or dogs.
+The project helps understand image classification techniques and demonstrates how feature extraction combined with machine learning can be applied to real-world problems.
 
-Uses SVM for robust binary classification.
+---
 
-Predicts single images .
+## 📌 Objective
 
-Shows accuracy, confusion matrix, and classification report.
+* Classify images of cats and dogs using machine learning.
+* Extract **HOG features** to represent images efficiently.
+* Build an SVM model for robust binary classification.
+* Evaluate model performance using **accuracy, confusion matrix, and classification report**.
 
+---
 
-Requirements
+## 📂 Dataset
 
-Python 3.8+
+The dataset consists of cat and dog images, divided into folders.
 
-Libraries: numpy, opencv-python, scikit-image, scikit-learn, matplotlib, seaborn, pandas
+**Features used:**
 
-How to Use
+* Raw pixel information transformed into **HOG feature vectors**
 
-Train the SVM model on HOG features extracted from cat and dog images.
+---
 
-Evaluate the model using test data to check accuracy and classification report.
+## 🛠️ Technologies Used
 
-Predict single images,
+* **Python**
+* Libraries: `numpy`, `opencv-python`, `scikit-image`, `scikit-learn`, `matplotlib`, `seaborn`, `pandas`
 
-Folder Structure
-project/
-│
-├─ train/
-│   ├─ cats/
-    └─ dogs/
+---
 
+## 🚀 Steps Involved
 
-Results
+1. Import and explore the dataset.
+2. Preprocess images and extract **HOG features**.
+3. Split dataset into training and testing sets.
+4. Train an **SVM classifier** on HOG features.
+5. Evaluate the model using accuracy, confusion matrix, and classification report.
+6. Predict single image.
 
-Shows model accuracy, confusion matrix, and classification report.
+---
 
-Predictions for multiple images can be saved in CSV for analysis.
+## 📊 Results
 
-Notes
+* **Accuracy:70%
+* **Image predictions:** Model can classify images as either **Cat** or **Dog**.
+* Confusion matrix and classification report confirm the model’s performance.
+* Model can help in applications like automated pet recognition or dataset labeling.
 
-Images should be in proper formats (jpg, png).
+---
 
-HOG features are extracted from grayscale images internally.
+## 📜 License
 
-The SVM model works only with HOG feature vectors.
+This project is created as part of the **Prodigy Infotech Machine Learning Internship**.
+
+---
+
+## 👩‍💻 Author
+
+**Manshi Singh**
+🎓 B.Tech in Computer Science and Engineering (AI & ML Specialization)
+💼 Machine Learning Intern @ Prodigy Infotech
+
+---
+
 
